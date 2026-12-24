@@ -47,6 +47,7 @@ My primary interests include **Binary Exploitation (Pwn), Reverse Engineering, W
 
 | Project | Stack | Summary |
 | :--- | :---: | :--- |
+| **[PWNWARE](https://github.com/TheLastRE2/PWNWARE)** | `Assembly` · `Python` | 32-bit MASM + Irvine32 stack-based VM, multi-pane x86 debugger & `re2` exploit-learning lab (stack/heap/UAF, NX/ASLR/canary/bounds toggles) |
 | **[RestInProcesses](https://github.com/TheLastRE2/RestInProcesses)** | `C++` | `r!pCORD` — Windows x64 Manipulation |
 | **[Pwns](https://github.com/TheLastRE2/Pwns)** | `C++` | Three isolated Windows x64 exploitation labs: stack overflow with info leak + IAT ROP, heap use-after-free, format-string write |
 | **[elfscout](https://github.com/TheLastRE2/elfscout)** | `Python` | Zero-dependency ELF32/64 hardening auditor, Intel CET `endbr64` verifier, OASIS SARIF 2.1.0 CI policy engine |
