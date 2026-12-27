@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/TheLastRE2/TheLastRE2/badge/last-active.svg" alt="Last Active" />
+  <img src="https://github.com/TheLastRE2/TheLastRE2/raw/refs/heads/badge/last-active.svg" alt="Last Active" />
 </p>
 
 <p align="center"><code>Looped in a write-what-where primitive</code></p>
