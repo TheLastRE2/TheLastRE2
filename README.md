@@ -2,6 +2,10 @@
   <img alt="TheLastRE2 (!root) — Cybersecurity @ AirUni NCSA" src="Images/header-banner.svg" width="100%" />
 </p>
 
+<p align="center">
+  <img alt="PRO — TheLastRE2 Elite Tier" src="Images/pro-label.svg" width="420" />
+</p>
+
 ---
 
 <p align="center">
@@ -31,6 +35,53 @@
   <a href="https://discord.com/users/1430608661935427627" title="Discord"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord" /></a>
   <a href="https://app.hackthebox.com/users/3709818" title="Hack The Box"><img src="https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&amp;logo=hackthebox&amp;logoColor=black" alt="Hack The Box" /></a>
   <a href="mailto:razaabbas10th@gmail.com" title="Email"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+</p>
+
+---
+
+## 🏆 ACHIEVEMENT VAULT — 24 BADGES
+
+<p align="center">
+  <img src="https://img.shields.io/github/stars/TheLastRE2?style=for-the-badge&logo=github&logoColor=white&color=FBBF24" alt="Stars" />
+  <img src="https://img.shields.io/github/followers/TheLastRE2?style=for-the-badge&logo=github&logoColor=white&color=38BDF8" alt="Followers" />
+  <img src="https://img.shields.io/github/repos/TheLastRE2?style=for-the-badge&logo=github&logoColor=white&color=A855F7" alt="Repositories" />
+  <img src="https://img.shields.io/github/commit-activity/total/TheLastRE2/TheLastRE2?style=for-the-badge&logo=github&logoColor=white&color=22C55E" alt="Commit Activity" />
+</p>
+
+<p align="center">
+  <img src="Images/badges/01-pull-shark.svg" width="160" alt="01-pull-shark" />
+  <img src="Images/badges/02-quickdraw.svg" width="160" alt="02-quickdraw" />
+  <img src="Images/badges/03-yolo.svg" width="160" alt="03-yolo" />
+  <img src="Images/badges/04-pair-extraordinaire.svg" width="160" alt="04-pair-extraordinaire" />
+  <img src="Images/badges/05-security-hawk.svg" width="160" alt="05-security-hawk" />
+  <img src="Images/badges/06-galaxy-brain.svg" width="160" alt="06-galaxy-brain" />
+</p>
+
+<p align="center">
+  <img src="Images/badges/07-arctic-code-vault.svg" width="160" alt="07-arctic-code-vault" />
+  <img src="Images/badges/08-starstruck.svg" width="160" alt="08-starstruck" />
+  <img src="Images/badges/09-public-temple-of-doom.svg" width="160" alt="09-public-temple-of-doom" />
+  <img src="Images/badges/10-mars-attack.svg" width="160" alt="10-mars-attack" />
+  <img src="Images/badges/11-stack-smasher.svg" width="160" alt="11-stack-smasher" />
+  <img src="Images/badges/12-heap-whisperer.svg" width="160" alt="12-heap-whisperer" />
+</p>
+
+<p align="center">
+  <img src="Images/badges/13-elf-warden.svg" width="160" alt="13-elf-warden" />
+  <img src="Images/badges/14-ptrace-oracle.svg" width="160" alt="14-ptrace-oracle" />
+  <img src="Images/badges/15-vm-architect.svg" width="160" alt="15-vm-architect" />
+  <img src="Images/badges/16-host-seizure.svg" width="160" alt="16-host-seizure" />
+  <img src="Images/badges/17-ghost-in-the-iat.svg" width="160" alt="17-ghost-in-the-iat" />
+  <img src="Images/badges/18-syscall-gatekeeper.svg" width="160" alt="18-syscall-gatekeeper" />
+</p>
+
+<p align="center">
+  <img src="Images/badges/19-telemetry-blind.svg" width="160" alt="19-telemetry-blind" />
+  <img src="Images/badges/20-crash-on-terminate.svg" width="160" alt="20-crash-on-terminate" />
+  <img src="Images/badges/21-persistence-lord.svg" width="160" alt="21-persistence-lord" />
+  <img src="Images/badges/22-continuum-master.svg" width="160" alt="22-continuum-master" />
+  <img src="Images/badges/23-root-privilege.svg" width="160" alt="23-root-privilege" />
+  <img src="Images/badges/24-night-owl.svg" width="160" alt="24-night-owl" />
 </p>
 
 ---

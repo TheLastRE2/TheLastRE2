@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="96" viewBox="0 0 320 96" role="img" aria-label="Achievement: PUBLIC TEMPLE OF DOOM — PUBLIC REPO DESTROYED (MYTHIC)">
+  <defs>
+    <linearGradient id="bg9" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/><stop offset="100%" stop-color="#111c33"/>
+    </linearGradient>
+    <linearGradient id="edge9" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#fde68a" stop-opacity="0.25"/>
+    </linearGradient>
+    <radialGradient id="tile9" cx="0.5" cy="0.5" r="0.7">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.28"/><stop offset="100%" stop-color="#7c2d12" stop-opacity="0.9"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="318" height="94" rx="10" fill="url(#bg9)" stroke="url(#edge9)" stroke-width="1.5"/>
+  <path d="M2 24 L2 10 Q2 2 10 2 L60 2" fill="none" stroke="#fde68a" stroke-opacity="0.55" stroke-width="1"/>
+  <rect x="12" y="14" width="68" height="68" rx="8" fill="url(#tile9)" stroke="#f59e0b" stroke-opacity="0.55"/>
+  <text x="46" y="55" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="19" font-weight="700" fill="#fde68a">@@</text>
+  <text x="94" y="38" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="700" letter-spacing="0.3" fill="#fde68a">PUBLIC TEMPLE OF DOOM</text>
+  <text x="94" y="57" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="9.5" fill="#94a3b8">PUBLIC REPO DESTROYED</text>
+  <rect x="94" y="67" width="49" height="15" rx="3" fill="#7c2d12" stroke="#f59e0b" stroke-opacity="0.65" stroke-width="0.8"/>
+  <text x="99" y="78" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="8.5" font-weight="700" letter-spacing="0.9" fill="#fde68a">MYTHIC</text>
+  <text x="306" y="84" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="8" fill="#475569">#09</text>
+</svg>
