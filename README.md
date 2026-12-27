@@ -71,16 +71,4 @@ Pwns: [SomeOverFlow](https://github.com/TheLastRE2/Pwns/tree/main/SomeOverFlow) 
 
 </div>
 
----
 
-## Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="Images/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="Images/github-snake.svg" />
-  <img alt="github-snake" src="Images/github-snake-dark.svg" width="100%" />
-</picture>
-
-</div>
