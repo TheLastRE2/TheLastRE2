@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FTheLastRE2%2FTheLastRE2%2Fbadge%2Flast-active.json&cacheSeconds=300" alt="Last Active" />
+  <img src="https://raw.githubusercontent.com/TheLastRE2/TheLastRE2/badge/last-active.svg" alt="Last Active" />
 </p>
 
 <p align="center"><code>Looped in a write-what-where primitive</code></p>

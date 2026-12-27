@@ -42,7 +42,7 @@ jobs:
           echo "last=${last} today=${today} message=${message}"
           echo "message=${message}" >> "$GITHUB_OUTPUT"
 
-      - name: Publish badge JSON to badge branch
+      - name: Publish badge JSON and SVG to badge branch
         env:
           MESSAGE: ${{ steps.calc.outputs.message }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -58,7 +58,26 @@ jobs:
             git checkout -q -B badge FETCH_HEAD
           fi
           printf '{"schemaVersion":1,"label":"last active","message":"%s","color":"A9B1BA"}\n' "$MESSAGE" > last-active.json
-          git add last-active.json
+          safe=$(printf '%s' "$MESSAGE" | sed 's/&/\&amp;/g; s/</\&lt;/g; s/>/\&gt;/g')
+          lw=74
+          mw=$(( ${#MESSAGE} * 7 + 14 ))
+          total=$(( lw + mw ))
+          cat > last-active.svg <<SVG
+<svg xmlns="http://www.w3.org/2000/svg" width="${total}" height="20" role="img" aria-label="last active: ${safe}">
+  <linearGradient id="s" x2="0" y2="100%"><stop offset="0" stop-color="#bbb" stop-opacity=".1"/><stop offset="1" stop-opacity=".1"/></linearGradient>
+  <clipPath id="r"><rect width="${total}" height="20" rx="3" fill="#fff"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="${lw}" height="20" fill="#555"/>
+    <rect x="${lw}" width="${mw}" height="20" fill="#A9B1BA"/>
+    <rect width="${total}" height="20" fill="url(#s)"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11">
+    <text x="37" y="14">last active</text>
+    <text x="$(( lw + mw / 2 ))" y="14" fill="#000">${safe}</text>
+  </g>
+</svg>
+SVG
+          git add last-active.json last-active.svg
           if git diff --cached --quiet; then
             echo "badge unchanged"
             exit 0
