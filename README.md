@@ -40,35 +40,3 @@
 I'm a **Cybersecurity student at AirUniversity (NCSA)** focused on offensive security, low-level program analysis, and developing practical capabilities through hands-on labs, CTFs, and custom security research tooling.
 
 My primary interests include **Binary Exploitation (Pwn), Reverse Engineering, Web Application Security, Cloud Security**.
-
----
-
-## Projects & Tooling
-
-| Project | Stack | Summary |
-| :--- | :---: | :--- |
-| **[PWNWARE](https://github.com/TheLastRE2/PWNWARE)** | `Assembly` · `Python` | 32-bit MASM + Irvine32 stack-based VM, multi-pane x86 debugger & `re2` exploit-learning lab (stack/heap/UAF, NX/ASLR/canary/bounds toggles) |
-| **[RestInProcesses](https://github.com/TheLastRE2/RestInProcesses)** | `C++` | `r!pCORD` — Windows x64 Manipulation |
-| **[Pwns](https://github.com/TheLastRE2/Pwns)** | `C++` | Three isolated Windows x64 exploitation labs: stack overflow with info leak + IAT ROP, heap use-after-free, format-string write |
-| **[elfscout](https://github.com/TheLastRE2/elfscout)** | `Python` | Zero-dependency ELF32/64 hardening auditor, Intel CET `endbr64` verifier, OASIS SARIF 2.1.0 CI policy engine |
-| **[heaplens](https://github.com/TheLastRE2/heaplens)** | `C` | Userland `ptmalloc2`-style allocator: 64 `tcache` bins, Safe-Linking, double-free detection, heap-state JSON export |
-| **[utrace](https://github.com/TheLastRE2/utrace)** | `C` | Standalone x86-64 `ptrace` crash analyzer: register→VMA resolver, De Bruijn offset solver, syscall profiler |
-| **[ZIPofDEATH](https://github.com/TheLastRE2/ZIPofDEATH)** | `C++` | BombShell |
-
-Pwns: [SomeOverFlow](https://github.com/TheLastRE2/Pwns/tree/main/SomeOverFlow) (stack overflow · info leak · stack pivot · IAT ROP) · [LeftOvers](https://github.com/TheLastRE2/Pwns/tree/main/LeftOvers) (heap use-after-free) · [StringsGoDeep](https://github.com/TheLastRE2/Pwns/tree/main/StringsGoDeep) (format-string write)
-
----
-
-## Cybersecurity Platforms
-
-### Hack The Box
-
-<div align="center">
-
-<a href="https://app.hackthebox.com/users/3709818">
-  <strong>View Hack The Box Profile →</strong>
-</a>
-
-</div>
-
-
