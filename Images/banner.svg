@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 228" width="880" height="228" role="img" aria-label="pwndbg checksec and info proc mappings for TheLastRE2">
+  <style>
+    .t {
+      font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", "Fira Code", Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 13.5px;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .cur { animation: blink 1.1s steps(1, end) infinite; }
+    @media (prefers-reduced-motion: reduce) { .cur { animation: none; } }
+  </style>
+
+  <!-- Seamless GitHub dark background — zero glow, zero chrome, zero clutter -->
+  <rect width="880" height="228" rx="6" fill="#0d1117"/>
+
+  <g class="t">
+    <!-- Command 1: checksec -->
+    <text x="24" y="34"><tspan fill="#ff5555" font-weight="700">pwndbg&gt;</tspan><tspan fill="#e6edf3" dx="8">checksec --file=./TheLastRE2</tspan></text>
+
+    <!-- Authentic pwndbg/pwntools checksec output -->
+    <text x="52" y="57"><tspan fill="#8b949e">Arch:</tspan><tspan fill="#e6edf3" x="148">amd64-64-little</tspan></text>
+    <text x="52" y="76"><tspan fill="#8b949e">RELRO:</tspan><tspan fill="#e6edf3" x="148">Full RELRO</tspan></text>
+    <text x="52" y="95"><tspan fill="#8b949e">Stack:</tspan><tspan fill="#e6edf3" x="148">Canary found</tspan></text>
+    <text x="52" y="114"><tspan fill="#8b949e">NX:</tspan><tspan fill="#e6edf3" x="148">NX enabled</tspan></text>
+    <text x="52" y="133"><tspan fill="#8b949e">PIE:</tspan><tspan fill="#e6edf3" x="148">PIE enabled</tspan></text>
+
+    <!-- Command 2: info proc mappings (real page-aligned offsets & perms) -->
+    <text x="24" y="162"><tspan fill="#ff5555" font-weight="700">pwndbg&gt;</tspan><tspan fill="#e6edf3" dx="8">info proc mappings</tspan></text>
+
+    <text x="52" y="185">
+      <tspan fill="#ff7b72">0x555555554000</tspan>
+      <tspan fill="#8b949e" x="196">0x555555555000</tspan>
+      <tspan fill="#8b949e" x="342">0x1000</tspan>
+      <tspan fill="#8b949e" x="424">0x0</tspan>
+      <tspan fill="#79c0ff" x="498">r--p</tspan>
+      <tspan fill="#e6edf3" x="556">/home/r4za/re2</tspan>
+    </text>
+    <text x="52" y="204">
+      <tspan fill="#ff7b72">0x555555555000</tspan>
+      <tspan fill="#8b949e" x="196">0x555555556000</tspan>
+      <tspan fill="#8b949e" x="342">0x1000</tspan>
+      <tspan fill="#8b949e" x="424">0x1000</tspan>
+      <tspan fill="#ffa657" x="498">r-xp</tspan>
+      <tspan fill="#e6edf3" x="556">/home/r4za/re2</tspan>
+      <tspan class="cur" fill="#e6edf3" dx="8">▌</tspan>
+    </text>
+  </g>
+</svg>
